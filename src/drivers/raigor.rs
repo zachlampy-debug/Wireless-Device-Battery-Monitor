@@ -57,8 +57,8 @@ pub fn poll(ctx: &mut PollContext) {
         ctx.add(
             DeviceStatus {
                 key: format!("raigor:{}:{}", hex4(VID), hex4(pid)),
-                name: "Fantech Raigor".into(),
-                kind: DeviceKind::Mouse,
+                name: "2.4 GHz Keyboard".into(),
+                kind: DeviceKind::Keyboard,
                 via: "2.4 GHz receiver".into(),
                 hw: Some((VID, pid)),
                 grace_sec: 1800,
